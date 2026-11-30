@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="vMarkGrad" x1="16" y1="16" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00B082" />
+      <stop offset="100%" stop-color="#067A89" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#FFFFFF" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#DCE5E2" stroke-width="2" />
+  <circle cx="32" cy="17" r="6.8" fill="#00A87B" />
+  <path
+    d="M12 22.5C19.5 24.5 25.2 37.5 32 52C38.8 37.5 44.5 24.5 52 22.5"
+    stroke="url(#vMarkGrad)"
+    stroke-width="7.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

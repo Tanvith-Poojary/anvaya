@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 94" fill="none">
+  <defs>
+    <linearGradient id="anvayaVGrad" x1="82" y1="14" x2="122" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00B082" />
+      <stop offset="100%" stop-color="#067A89" />
+    </linearGradient>
+  </defs>
+  <!-- a -->
+  <circle cx="22" cy="42" r="10.2" stroke="#0B304D" stroke-width="6.2" />
+  <path d="M32.2 31.8V52.2" stroke="#0B304D" stroke-width="6.2" stroke-linecap="round" />
+  <!-- n -->
+  <path d="M47 31.8V52.2" stroke="#0B304D" stroke-width="6.2" stroke-linecap="round" />
+  <path d="M47 41.5A10.2 10.2 0 0 1 67.4 41.5V52.2" stroke="#0B304D" stroke-width="6.2" stroke-linecap="round" />
+  <!-- v (uplifting teal care figure) -->
+  <circle cx="99.5" cy="15.5" r="6.2" fill="#00AC7E" />
+  <path
+    d="M79.5 21.5C86.2 23.2 92.2 36.2 99.5 52C106.8 36.2 112.8 23.2 119.5 21.5"
+    stroke="url(#anvayaVGrad)"
+    stroke-width="6.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <!-- a -->
+  <circle cx="141" cy="42" r="10.2" stroke="#0B304D" stroke-width="6.2" />
+  <path d="M151.2 31.8V52.2" stroke="#0B304D" stroke-width="6.2" stroke-linecap="round" />
+  <!-- y -->
+  <path d="M166 31.8V41.5A10.2 10.2 0 0 0 186.4 41.5V31.8" stroke="#0B304D" stroke-width="6.2" stroke-linecap="round" />
+  <path d="M185.2 44.5L175.8 64.5" stroke="#0B304D" stroke-width="6.2" stroke-linecap="round" />
+  <!-- a -->
+  <circle cx="209.5" cy="42" r="10.2" stroke="#0B304D" stroke-width="6.2" />
+  <path d="M219.7 31.8V52.2" stroke="#0B304D" stroke-width="6.2" stroke-linecap="round" />
+  <!-- Tagline -->
+  <text
+    x="10"
+    y="82"
+    fill="#4E635E"
+    font-family="Plus Jakarta Sans, Segoe UI, system-ui, sans-serif"
+    font-size="10.5"
+    font-weight="600"
+  >
+    Less time on paperwork. More time for people.
+  </text>
+</svg>
